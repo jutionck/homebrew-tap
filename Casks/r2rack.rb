@@ -5,8 +5,7 @@ cask "r2rack" do
   sha256 arm:   "37c871d6d7d883e454281b01c2deab1070bb6541af493be9e5be2fa9e0d8e8e8",
          intel: "609a7fa488fe007f45047542d44071b7a8b478bb01438c33fb83edf3ac60f99e"
 
-  url "https://github.com/jutionck/r2rack/releases/download/v#{version}/r2rack_#{version}_#{arch}.dmg",
-      verified: "github.com/jutionck/r2rack/"
+  url "https://github.com/jutionck/r2rack/releases/download/v#{version}/r2rack_#{version}_#{arch}.dmg"
   name "r2rack"
   desc "Manage many Cloudflare R2 accounts with API tokens"
   homepage "https://r2rack.jutionck.com/"
@@ -18,7 +17,7 @@ cask "r2rack" do
 
   # r2rack updates itself; brew upgrade works too.
   auto_updates true
-  depends_on macos: ">= :high_sierra"
+  depends_on :macos
 
   app "r2rack.app"
 
