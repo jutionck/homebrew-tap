@@ -3,12 +3,11 @@
 Homebrew casks for [r2rack](https://github.com/jutionck/r2rack), a desktop app to manage many Cloudflare R2 accounts.
 
 ```sh
-brew tap jutionck/tap
 brew trust jutionck/tap
 brew install --cask jutionck/tap/r2rack
 ```
 
-Homebrew asks you to trust a tap before it loads casks from it; `brew trust` does that once.
+Homebrew asks you to trust a tap before it loads casks from it; `brew trust` does that once, and the install adds the tap.
 
 r2rack isn't code-signed, so macOS blocks the first launch. After installing, allow it once:
 
