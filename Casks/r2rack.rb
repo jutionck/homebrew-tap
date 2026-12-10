@@ -1,9 +1,9 @@
 cask "r2rack" do
   arch arm: "aarch64", intel: "x64"
 
-  version "0.7.0"
-  sha256 arm:   "627ef913a85ca0331371870127445a1a7d1d3755f8d4f6f3313304aad2576c3e",
-         intel: "5f650ad717ee8a42ad202aa7fc50247f123744b34c54e233ae23cf8efc20a165"
+  version "0.8.0"
+  sha256 arm:   "76ca7636914da9c6d49424476c5b665d7266bbd3af087812a487c182f052e8d2",
+         intel: "67587df7b343af741a81f39974dea7f5b5446d540ad9440308fc6ea2c83c7072"
 
   url "https://github.com/jutionck/r2rack/releases/download/v#{version}/r2rack_#{version}_#{arch}.dmg"
   name "r2rack"
