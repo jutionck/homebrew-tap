@@ -5,7 +5,7 @@ Homebrew casks for [r2rack](https://github.com/jutionck/r2rack), a desktop app t
 ```sh
 brew tap jutionck/tap
 brew trust jutionck/tap
-brew install --cask r2rack
+brew install --cask jutionck/tap/r2rack
 ```
 
 Homebrew asks you to trust a tap before it loads casks from it; `brew trust` does that once.
